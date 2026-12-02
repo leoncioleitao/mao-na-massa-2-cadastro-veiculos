@@ -1,65 +1,85 @@
-# Mão na Massa 2 — Cadastro de veículos
+# Mão na Massa 2 — Cadastro de Veículos
 
-Aplicação React para cadastro de veículos, desenvolvida com Vite e baseada nos requisitos do enunciado.
+## Apresentação do projeto
 
-## Requisitos implementados
+Desenvolvi esta aplicação como parte da atividade **Mão na Massa 2**, da unidade curricular de Desenvolvimento Web III, utilizando React e Vite.
 
-- Formulário de cadastro com placa, marca, modelo, ano, cor, tipo, combustível e quilometragem.
-- Validação dos campos durante a digitação usando `useState` e `onChange`.
-- `useEffect` observa as alterações do formulário, atualiza os erros e determina se os dados estão válidos.
-- O botão de gerar requisição POST só fica habilitado quando todos os dados são válidos.
-- Ao enviar, a aplicação monta e exibe o método POST, um endpoint ilustrativo e o JSON do veículo.
-- Não existe backend: a requisição é apenas demonstrada na interface, conforme permite o enunciado.
+O objetivo do projeto foi colocar em prática os conhecimentos adquiridos durante as aulas, desenvolvendo um formulário para cadastro de veículos, com validação dos dados em tempo real e demonstração de uma requisição HTTP utilizando o método POST.
 
-## Como executar no VS Code
+## Funcionalidades desenvolvidas
 
-É necessário ter Node.js e npm instalados.
+Durante o desenvolvimento da aplicação, implementei as seguintes funcionalidades:
+
+- Formulário para cadastro de veículos.
+- Campos para placa, marca, modelo, ano de fabricação, cor, tipo de veículo, combustível e quilometragem.
+- Validação das informações enquanto os dados são digitados.
+- Identificação e apresentação de mensagens de erro nos campos inválidos.
+- Habilitação do botão de cadastro somente quando todos os campos estiverem preenchidos corretamente.
+- Geração e apresentação de uma requisição POST com os dados do veículo em formato JSON.
+- Opção para copiar o conteúdo do JSON gerado.
+
+## Tecnologias e recursos utilizados
+
+Para desenvolver este projeto, utilizei:
+
+- **React:** construção da interface da aplicação.
+- **JavaScript:** implementação da lógica e das validações.
+- **Vite:** criação e execução do ambiente de desenvolvimento.
+- **CSS:** estilização e organização visual da aplicação.
+- **HTML:** estrutura inicial da página.
+
+## Aplicação dos Hooks do React
+
+Durante o desenvolvimento, utilizei os seguintes recursos do React:
+
+**useState**
+
+Utilizei o hook `useState` para armazenar e controlar os dados preenchidos no formulário, as mensagens de validação e o estado de habilitação do botão de cadastro.
+
+**onChange**
+
+Utilizei o evento `onChange` para identificar as alterações realizadas nos campos e atualizar os respectivos valores no estado da aplicação.
+
+**useEffect**
+
+Utilizei o hook `useEffect` para monitorar as alterações nos dados do formulário, executar as validações e verificar se todas as informações estão corretas. Dessa forma, o botão de cadastro é habilitado somente quando os dados são válidos.
+
+## Como executar a aplicação
+
+Para executar o projeto localmente, é necessário ter o Node.js e o npm instalados.
+
+1. Abra a pasta do projeto no Visual Studio Code.
+2. Abra o terminal integrado.
+3. Execute o comando para instalar as dependências:
 
 ```bash
 npm install
+```
+
+4. Inicie o servidor de desenvolvimento:
+
+```bash
 npm run dev
 ```
 
-Abra no navegador o endereço local apresentado pelo Vite (normalmente `http://localhost:5173`).
+5. Abra no navegador o endereço apresentado pelo Vite, normalmente:
 
-Para testar a versão de produção:
-
-```bash
-npm run build
-npm run preview
+```text
+http://localhost:5173
 ```
 
-## Publicar no GitHub
+## Demonstração da requisição POST
 
-1. Crie um repositório vazio no GitHub.
-2. Abra o terminal dentro desta pasta.
-3. Execute:
+Ao preencher corretamente todos os campos e clicar em **Gerar requisição POST**, a aplicação apresenta uma demonstração da requisição que poderia ser enviada a um endpoint REST.
 
-```bash
-git init
-git add .
-git commit -m "Mao na Massa 2 - cadastro de veiculos"
-git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
-git push -u origin main
-```
+Os dados são organizados em formato JSON, permitindo visualizar a estrutura das informações que seriam transmitidas ao servidor.
 
-Substitua a URL do exemplo pela URL do seu repositório.
+Conforme solicitado no enunciado da atividade, não implementei um backend, pois o objetivo é demonstrar a construção da requisição e a organização dos dados.
 
-## Publicar na Vercel (pontuação extra)
+## Considerações finais
 
-1. Entre em https://vercel.com/ e conecte sua conta GitHub.
-2. Clique em **Add New → Project** e importe o repositório.
-3. A Vercel normalmente identifica o Vite automaticamente.
-4. Confirme o comando de build `npm run build` e a pasta de saída `dist`.
-5. Clique em **Deploy**. Ao final, copie o endereço público gerado.
+Com o desenvolvimento desta atividade, coloquei em prática os conhecimentos sobre componentes React, gerenciamento de estados, eventos JavaScript, Hooks e validação de formulários.
 
-## Hooks utilizados
+O projeto me permitiu compreender melhor como utilizar `useState`, `useEffect` e `onChange` na construção de aplicações interativas, além de trabalhar com a estruturação de dados em JSON para uma possível comunicação com serviços REST.
 
-- **useState:** guarda os valores digitados, os erros de validação, o estado de validade e a visualização da requisição.
-- **onChange:** atualiza o estado do formulário a cada alteração feita pelo usuário.
-- **useEffect:** observa `vehicle`, executa a validação e habilita ou desabilita o botão conforme o resultado.
-
-## Observação sobre a placa
-
-A validação aceita o padrão Mercosul (`ABC1D23`) e o padrão antigo (`ABC1234`).
+**Desenvolvimento Web III — Curso Técnico em Informática para Internet | IFSC**
